@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,sans-serif;background:#eef2ef;color:#17251f}
+header{background:#1f4d3a;color:#fff;padding:24px 5%;border-bottom:8px solid #c99a2e}
+h1{margin:0;font-family:Georgia,serif;font-size:2.2rem}
+header p{margin:4px 0 0}
+h2{margin-top:0;font-family:Georgia,serif}
+main{display:grid;grid-template-columns:280px 1fr;gap:20px;padding:20px 5%;align-items:start}
+.panel{background:#fff;padding:20px;border-radius:6px;min-width:0;box-shadow:0 2px 10px rgba(0,0,0,.04)}
+label{display:block;margin-bottom:10px;font-size:.9rem}
+input{display:block;width:100%;padding:10px;margin-top:4px;border:1px solid #9aaea3;border-radius:4px;font:inherit}
+button{padding:9px 13px;border:0;border-radius:4px;background:#1f4d3a;color:#fff;font:inherit;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+button.hapus{background:#a32e2e}
+.gulir{overflow-x:auto;margin-top:12px}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #dde6e0}
+td.aksi{white-space:nowrap}
+td button{margin-right:4px}
+footer{text-align:center;padding:16px;font-size:.85rem}
+.site-header{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.user-area{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.logout-link{color:#fff;border:1px solid rgba(255,255,255,.7);padding:8px 12px;border-radius:4px;text-decoration:none}
+.inline-form{display:inline}
+.batal-link{margin-left:10px;color:#1f4d3a}
+.search-form{max-width:480px}
+.pesan{padding:10px 12px;background:#e5efe8;border-radius:4px}
+.pesan.error{background:#f9e5e5;color:#8b2222}
+.halaman-auth{min-height:100vh;display:grid;place-items:center;padding:24px}
+.auth-wrap{display:block;width:100%;max-width:440px;padding:0}
+.auth-panel{padding:30px}
+.auth-title{font-size:1.9rem;color:#1f4d3a}
+.auth-panel>p{margin-top:6px;color:#59665f}
+.auth-panel .full{width:100%;margin-top:8px}
+.auth-foot{text-align:center;margin-bottom:0!important}
+.auth-foot a{color:#1f4d3a;font-weight:600}
+@media(max-width:760px){
+ main{grid-template-columns:1fr}
+ .site-header{align-items:flex-start;flex-direction:column}
+ .user-area{width:100%;justify-content:space-between}
+}
